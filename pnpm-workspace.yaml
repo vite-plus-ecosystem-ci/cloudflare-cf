@@ -34,6 +34,7 @@ minimumReleaseAgeExclude:
   - miniflare
   - workerd
   - wrangler
+  - yuku@0.30.1
 
 # pnpm blocks install scripts by default; allowlist what needs them.
 allowBuilds:
@@ -44,11 +45,10 @@ allowBuilds:
 
 gitChecks: false
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@8.4.0
-  vite-plus: 1.9.0
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7
+  vite-plus: 0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7
 overrides:
   vite@*: "catalog:"
-  vitest@*: 5.1.2
 peerDependencyRules:
   allowAny:
     - vite
