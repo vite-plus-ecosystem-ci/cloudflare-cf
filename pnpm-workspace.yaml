@@ -31,6 +31,15 @@ minimumReleaseAgeExclude:
   - miniflare
   - workerd
   - wrangler
+  - "@tsrs/darwin-arm64@7.1.0-rc.5"
+  - "@tsrs/darwin-x64@7.1.0-rc.5"
+  - "@tsrs/linux-arm64-gnu@7.1.0-rc.5"
+  - "@tsrs/linux-arm64-musl@7.1.0-rc.5"
+  - "@tsrs/linux-x64-gnu@7.1.0-rc.5"
+  - "@tsrs/linux-x64-musl@7.1.0-rc.5"
+  - "@tsrs/win32-arm64@7.1.0-rc.5"
+  - "@tsrs/win32-x64@7.1.0-rc.5"
+  - tsrs@7.1.0-rc.5
 
 # pnpm blocks install scripts by default; allowlist what needs them.
 allowBuilds:
@@ -41,8 +50,8 @@ allowBuilds:
 
 gitChecks: false
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91
-  vite-plus: 0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.660affa53ce654d80433532ab9db25b11ada150f
+  vite-plus: 0.0.0-commit.660affa53ce654d80433532ab9db25b11ada150f
 overrides:
   vite@*: "catalog:"
 peerDependencyRules:
