@@ -41,11 +41,10 @@ allowBuilds:
 
 gitChecks: false
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@8.4.2000
-  vite-plus: 1.10.0
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.ef3dda5674d594cfc322d6630da10453ddef9fa0
+  vite-plus: 0.0.0-commit.ef3dda5674d594cfc322d6630da10453ddef9fa0
 overrides:
   vite@*: "catalog:"
-  vitest@*: 5.1.2
 peerDependencyRules:
   allowAny:
     - vite
